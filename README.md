@@ -21,8 +21,15 @@ The `.pdb` files in `Demand/03 Path Files/` are not tracked in git. Download the
 
 ### Setup
 
-1. Clone or download the repo
-2. Grab the `.pdb` files from the latest [release zip](../../releases) and place them in `Demand/03 Path Files/`
+1. Download the latest [release zip](../../releases) and unzip it to a working location on your machine
+2. Open `Oahu Microsimulation Model.smp` in TransModeler
+
+### For developers
+
+If you need to make changes and contribute back:
+
+1. Clone the repo with GitHub Desktop (or `git clone`)
+2. Grab the `.pdb` files from the latest [release zip](../../releases) and drop them into `Demand/03 Path Files/` — they are not tracked in git
 3. Open `Oahu Microsimulation Model.smp` in TransModeler
 
 ## Working with this repo
