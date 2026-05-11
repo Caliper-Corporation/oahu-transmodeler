@@ -1,0 +1,6 @@
+Area Features
+106,codepage=65001
+"ID",I,1,4,0,10,0,,"","",,"Sum",
+"Feature_Name",C,5,50,0,50,0,,"","",,"Copy",
+"Feature_Type",C,55,50,0,50,0,,"","",,"Copy",
+"CCSTYLE",S,105,2,0,6,0,,"","",,"Sum",

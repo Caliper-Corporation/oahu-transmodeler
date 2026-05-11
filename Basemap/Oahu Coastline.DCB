@@ -1,0 +1,8 @@
+Oahu Coastline
+32,codepage=65001
+"ID",I,1,4,0,10,0,,"","",,"Sum",
+"AREA",R,5,8,0,19,3,,"","",,"Sum",
+"PERIMETER",R,13,8,0,19,3,,"","",,"Sum",
+"COASTLINE_",I,21,4,0,9,0,,"","",,"Sum",
+"COASTLIN_1",I,25,4,0,9,0,,"","",,"Sum",
+"WATER",I,29,4,0,9,0,,"","",,"Sum",
