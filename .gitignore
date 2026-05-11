@@ -1,0 +1,12 @@
+# Warm-start path files — distributed via release zip, not git
+# These are derived files (>50 MB each, PM.pdb exceeds GitHub's 100 MB limit),
+# but are required as warm-start inputs. Grab them from the latest release zip.
+Demand/03 Path Files/*.pdb
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+desktop.ini
+*~
+*.swp
+*.bak
