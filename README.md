@@ -6,29 +6,24 @@ Island-wide TransModeler microsimulation model of Oahu, Hawaii. Open `Oahu Micro
 
 | Folder | Contents |
 |---|---|
-| `Basemap/` | Network geometry, roads, area features, coastline |
+| `Basemap/` | Supporting layers — area features, coastline, urban area |
+| `Simulation Databases/` | Network geometry (`.dbd`) and related simulation data |
 | `Demand/` | Trip matrices (auto/truck/bus by class), bike & pedestrian demand, path files |
 | `Routing/` | Turning delays, prohibitions, historical travel times |
 | `Signal Timing Plans/` | Signal timing files and turning movement data |
-| `Simulation Databases/` | Network simulation database (`.sgm`) |
 | `Transit/` | Transit routes, stops, schedules |
 | `Parameters/` | Model parameters (XML) |
 | `Output/` | Run outputs — **not tracked in git**, generated locally per run |
 
-## Required files not in git
+## Path files
 
-One large file is excluded from the repo and distributed via the GitHub release zip instead:
-
-- **`Demand/03 Path Files/2022 PM.pdb`** — PM peak path file used as a warm-start input. It is a derived file but is required to run the model without a cold start.
-
-For consistency, the smaller AM and Bike path files in the same folder are also distributed via the release zip rather than git.
+The `.pdb` files in `Demand/03 Path Files/` are not tracked in git. Download them from the latest [release zip](../../releases) and drop them into that folder.
 
 ### Setup
 
 1. Clone or download the repo
-2. Download the latest release zip from the [Releases page](../../releases)
-3. Extract the `.pdb` files into `Demand/03 Path Files/`
-4. Open `Oahu Microsimulation Model.smp` in TransModeler
+2. Grab the `.pdb` files from the latest [release zip](../../releases) and place them in `Demand/03 Path Files/`
+3. Open `Oahu Microsimulation Model.smp` in TransModeler
 
 ## Working with this repo
 
