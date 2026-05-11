@@ -3,6 +3,12 @@
 # but are required as warm-start inputs. Grab them from the latest release zip.
 Demand/03 Path Files/*.pdb
 
+# Microsimulation outputs — generated per-run, not source
+Output/
+
+# TransModeler per-user project manager state (hardcoded absolute paths, MRU, etc.)
+*project manager.xml
+
 # OS / editor cruft
 Thumbs.db
 .DS_Store
