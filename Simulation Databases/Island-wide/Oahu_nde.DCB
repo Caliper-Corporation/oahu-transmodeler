@@ -1,10 +1,10 @@
 
-369,codepage=65001
-"ID",I,1,4,0,12,0,,"","",,"Sum",
+377,codepage=65001
+"ID",I,1,4,0,4,0,,"","",,"Sum",
 "Transit_Station_Name",C,5,60,0,60,0,,"","",,"Copy",
 "Signalized",I,65,4,0,8,0,,"","",,"Sum",
 "Signalized_NotInShapefile",I,69,4,0,8,0,,"","signals we can see in Google Maps but don't exist in the Oahu_trafficsignals shapefile",,"Sum",
-"Signalized_Multinode",I,73,4,0,8,0,,"","Guessing whether multinode controller based on proximity and geometry",,"Sum",
+"Signalized_Multinode",I,73,4,0,8,0,,"","Whether multinode controller based on proximity and geometry. Value represents how many nodes are in the multinode controller.",,"Sum",
 "Signalized_Number",C,77,5,0,5,0,,"","from the \"Number\" field in the Oahu_trafficsignals shapefile",,"Copy",
 "NodeIDMergedSynchroAM",I,82,4,0,8,0,,"","Node ID after merging all AM Synchro databases used for importing timing plans from AM Merged.tms",,"Sum",
 "NodeIDMergedSynchroPM",I,86,4,0,8,0,,"","Node ID after merging all PM Synchro databases used for importing timing plans from PM Merged.tms",,"Sum",
@@ -23,3 +23,5 @@
 "Ped Counts PM",I,358,4,0,8,0,,"","Number of ped movements with count data between 13:00 and 19:00",,"Sum",
 "ExclusivePedPhase",I,362,4,0,8,0,,"","1 = Has exclusive ped phase",,"Sum",
 "UpdatePedTimingsManually",I,366,4,0,8,0,,"","Update crosswalks and Walk/FDW times manually",,"Sum",
+"est",I,370,4,0,8,0,,"","",,"Sum",
+"MidBlockCrossing",I,374,4,0,8,0,,"","1 if it's a mid block crossing",,"Sum",
